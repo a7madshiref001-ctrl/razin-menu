@@ -1,0 +1,427 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "generated": "2026-07-09",
+    "source": "PLACEHOLDER menu — items & prices to be confirmed by RAZIN (IG: razinb26)",
+    "note": "kcal & caffeine_mg are ESTIMATES for display (nutrition_estimated=true) — café confirms. allergens are inferred and must be confirmed (allergens_confirmed=false)."
+  },
+  "brand": {
+    "name_ar": "رازن",
+    "name_en": "RAZIN",
+    "tagline_ar": "قهوة مختصة",
+    "tagline_en": "Specialty Coffee",
+    "location_ar": "",
+    "location_en": "",
+    "hours_ar": "",
+    "hours_en": "",
+    "rating": null,
+    "instagram": "https://instagram.com/razinb26",
+    "tiktok": "",
+    "maps": "",
+    "whatsapp_admin": "201065736335"
+  },
+  "allergen_ref": [
+    { "key": "gluten", "ar": "جلوتين", "en": "Gluten" },
+    { "key": "crustaceans", "ar": "قشريات", "en": "Crustaceans" },
+    { "key": "eggs", "ar": "بيض", "en": "Eggs" },
+    { "key": "fish", "ar": "أسماك", "en": "Fish" },
+    { "key": "peanuts", "ar": "فول سوداني", "en": "Peanuts" },
+    { "key": "soy", "ar": "صويا", "en": "Soy" },
+    { "key": "milk", "ar": "حليب", "en": "Milk" },
+    { "key": "treenuts", "ar": "مكسرات", "en": "Tree nuts" },
+    { "key": "celery", "ar": "كرفس", "en": "Celery" },
+    { "key": "mustard", "ar": "خردل", "en": "Mustard" },
+    { "key": "sesame", "ar": "سمسم", "en": "Sesame" },
+    { "key": "sulphites", "ar": "كبريتات", "en": "Sulphites" },
+    { "key": "lupin", "ar": "ترمس", "en": "Lupin" },
+    { "key": "molluscs", "ar": "رخويات", "en": "Molluscs" }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "slug": "pourover",
+      "name_ar": "القهوة المقطّرة",
+      "name_en": "Pour-Over",
+      "sub_ar": "تحضير يدوي بحبوب مختصة — محاصيل تتغيّر موسميًا",
+      "sub_en": "Hand-brewed specialty lots, rotating seasonally",
+      "image": "assets/cat/pourover.jpg",
+      "items": [
+        {
+          "id": "p1",
+          "name_ar": "V60 إثيوبيا",
+          "name_en": "V60 Ethiopia",
+          "desc_ar": "إيحاءات التوت الأزرق والياسمين — حموضة مشرقة وقوام ناعم",
+          "desc_en": "Blueberry & jasmine notes — bright acidity, silky body",
+          "price": 20, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 8, "caffeine_mg": 120, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "p2",
+          "name_ar": "V60 كولومبيا",
+          "name_en": "V60 Colombia",
+          "desc_ar": "كراميل وفواكه حمراء — توازن حلو ونهاية طويلة",
+          "desc_en": "Caramel & red fruits — sweet balance, long finish",
+          "price": 20, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 8, "caffeine_mg": 120, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "p3",
+          "name_ar": "كيمكس",
+          "name_en": "Chemex",
+          "desc_ar": "كوب صافٍ بنكهات نظيفة — يكفي شخصين",
+          "desc_en": "Clean, clear cup — serves two",
+          "price": 24, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 10, "caffeine_mg": 150, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "p4",
+          "name_ar": "قهوة اليوم",
+          "name_en": "Coffee of the Day",
+          "desc_ar": "اختيار الباريستا من محصول اليوم",
+          "desc_en": "Barista's pick from today's crop",
+          "price": 14, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 8, "caffeine_mg": 110, "nutrition_estimated": true, "available": true
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "slug": "espresso",
+      "name_ar": "مشروبات الإسبريسو",
+      "name_en": "Espresso Bar",
+      "sub_ar": "من قلب الماكينة — كريمة غنية وحليب مخملي",
+      "sub_en": "Rich crema, velvety milk",
+      "image": "assets/cat/espresso.jpg",
+      "items": [
+        {
+          "id": "e1",
+          "name_ar": "إسبريسو",
+          "name_en": "Espresso",
+          "desc_ar": "شوت مركّز بكريمة ذهبية",
+          "desc_en": "Concentrated shot, golden crema",
+          "price": 10, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 5, "caffeine_mg": 63, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e2",
+          "name_ar": "أمريكانو",
+          "name_en": "Americano",
+          "desc_ar": "إسبريسو مع ماء ساخن — نقي وجريء",
+          "desc_en": "Espresso with hot water — clean & bold",
+          "price": 12, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 10, "caffeine_mg": 95, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e3",
+          "name_ar": "كورتادو",
+          "name_en": "Cortado",
+          "desc_ar": "إسبريسو مع حليب مبخّر بالتساوي",
+          "desc_en": "Equal parts espresso & steamed milk",
+          "price": 14, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 60, "caffeine_mg": 63, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e4",
+          "name_ar": "فلات وايت",
+          "name_en": "Flat White",
+          "desc_ar": "شوتين إسبريسو مع حليب مايكروفوم",
+          "desc_en": "Double shot with microfoam milk",
+          "price": 16, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 130, "caffeine_mg": 126, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e5",
+          "name_ar": "لاتيه",
+          "name_en": "Latte",
+          "desc_ar": "إسبريسو مع حليب مبخّر ورغوة خفيفة",
+          "desc_en": "Espresso, steamed milk, light foam",
+          "price": 17, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 150, "caffeine_mg": 75, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e6",
+          "name_ar": "كابتشينو",
+          "name_en": "Cappuccino",
+          "desc_ar": "ثلث إسبريسو، ثلث حليب، ثلث رغوة",
+          "desc_en": "Equal thirds espresso, milk & foam",
+          "price": 16, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 120, "caffeine_mg": 75, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e7",
+          "name_ar": "سبانيش لاتيه",
+          "name_en": "Spanish Latte",
+          "desc_ar": "لاتيه بالحليب المكثّف — حلا متوازن",
+          "desc_en": "Latte with condensed milk — balanced sweetness",
+          "price": 19, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 220, "caffeine_mg": 75, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e8",
+          "name_ar": "موكا",
+          "name_en": "Mocha",
+          "desc_ar": "إسبريسو مع شوكولاتة داكنة وحليب",
+          "desc_en": "Espresso, dark chocolate & milk",
+          "price": 18, "currency": "SAR",
+          "allergens": ["milk", "soy"], "allergens_confirmed": false,
+          "kcal": 240, "caffeine_mg": 90, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "e9",
+          "name_ar": "هوت شوكلت",
+          "name_en": "Hot Chocolate",
+          "desc_ar": "شوكولاتة بلجيكية ذائبة بالحليب",
+          "desc_en": "Belgian chocolate melted in milk",
+          "price": 17, "currency": "SAR",
+          "allergens": ["milk", "soy"], "allergens_confirmed": false,
+          "kcal": 250, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "slug": "cold",
+      "name_ar": "المشروبات الباردة",
+      "name_en": "Cold Drinks",
+      "sub_ar": "انتعاش بارد على مدار اليوم",
+      "sub_en": "Cold & refreshing, all day",
+      "image": "assets/cat/cold.jpg",
+      "items": [
+        {
+          "id": "d1",
+          "name_ar": "آيس أمريكانو",
+          "name_en": "Iced Americano",
+          "desc_ar": "شوتين إسبريسو على ثلج وماء بارد",
+          "desc_en": "Double espresso over ice & cold water",
+          "price": 14, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 10, "caffeine_mg": 126, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "d2",
+          "name_ar": "آيس لاتيه",
+          "name_en": "Iced Latte",
+          "desc_ar": "إسبريسو مع حليب بارد على ثلج",
+          "desc_en": "Espresso with cold milk over ice",
+          "price": 18, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 160, "caffeine_mg": 75, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "d3",
+          "name_ar": "آيس سبانيش لاتيه",
+          "name_en": "Iced Spanish Latte",
+          "desc_ar": "الأكثر طلبًا — حليب مكثّف وإسبريسو على ثلج",
+          "desc_en": "Best seller — condensed milk & espresso over ice",
+          "price": 21, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 230, "caffeine_mg": 75, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "d4",
+          "name_ar": "كولد برو",
+          "name_en": "Cold Brew",
+          "desc_ar": "منقوع ١٦ ساعة — نعومة عالية وكافيين أعلى",
+          "desc_en": "16-hour steep — extra smooth, extra caffeine",
+          "price": 19, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 15, "caffeine_mg": 155, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "d5",
+          "name_ar": "آيس موكا",
+          "name_en": "Iced Mocha",
+          "desc_ar": "شوكولاتة وإسبريسو وحليب على ثلج",
+          "desc_en": "Chocolate, espresso & milk over ice",
+          "price": 20, "currency": "SAR",
+          "allergens": ["milk", "soy"], "allergens_confirmed": false,
+          "kcal": 250, "caffeine_mg": 90, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "d6",
+          "name_ar": "آيس V60",
+          "name_en": "Iced V60",
+          "desc_ar": "مقطّرة باردة تُحضّر مباشرة على الثلج",
+          "desc_en": "Pour-over brewed directly over ice",
+          "price": 21, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 10, "caffeine_mg": 120, "nutrition_estimated": true, "available": true
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "slug": "matcha",
+      "name_ar": "الماتشا",
+      "name_en": "Matcha",
+      "sub_ar": "ماتشا يابانية بدرجة سيريمونيال",
+      "sub_en": "Ceremonial-grade Japanese matcha",
+      "image": "assets/cat/matcha.jpg",
+      "items": [
+        {
+          "id": "m1",
+          "name_ar": "ماتشا لاتيه",
+          "name_en": "Matcha Latte",
+          "desc_ar": "ماتشا مخفوقة مع حليب مبخّر",
+          "desc_en": "Whisked matcha with steamed milk",
+          "price": 20, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 180, "caffeine_mg": 60, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "m2",
+          "name_ar": "آيس ماتشا لاتيه",
+          "name_en": "Iced Matcha Latte",
+          "desc_ar": "ماتشا مع حليب بارد على ثلج",
+          "desc_en": "Matcha with cold milk over ice",
+          "price": 22, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 190, "caffeine_mg": 60, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "m3",
+          "name_ar": "سترابيري ماتشا",
+          "name_en": "Strawberry Matcha",
+          "desc_ar": "طبقات الفراولة والحليب والماتشا",
+          "desc_en": "Layers of strawberry, milk & matcha",
+          "price": 25, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 230, "caffeine_mg": 55, "nutrition_estimated": true, "available": true
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "slug": "tea",
+      "name_ar": "الشاي",
+      "name_en": "Tea",
+      "sub_ar": "شاي مختار وأعشاب منقوعة بعناية",
+      "sub_en": "Selected teas & careful infusions",
+      "image": "assets/cat/tea.jpg",
+      "items": [
+        {
+          "id": "t1",
+          "name_ar": "شاي أحمر",
+          "name_en": "Black Tea",
+          "desc_ar": "شاي أسود منقوع طازج",
+          "desc_en": "Freshly steeped black tea",
+          "price": 8, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 2, "caffeine_mg": 40, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "t2",
+          "name_ar": "شاي أخضر بالنعناع",
+          "name_en": "Green Tea with Mint",
+          "desc_ar": "شاي أخضر مع نعناع طازج",
+          "desc_en": "Green tea with fresh mint",
+          "price": 10, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 4, "caffeine_mg": 28, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "t3",
+          "name_ar": "شاي أتاي مغربي",
+          "name_en": "Moroccan Atay",
+          "desc_ar": "أتاي تقليدي بالنعناع — إبريق",
+          "desc_en": "Traditional mint atay — pot",
+          "price": 14, "currency": "SAR",
+          "allergens": [], "allergens_confirmed": false,
+          "kcal": 60, "caffeine_mg": 30, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "t4",
+          "name_ar": "شاي كرك",
+          "name_en": "Karak Tea",
+          "desc_ar": "شاي بالحليب والهيل على الطريقة الخليجية",
+          "desc_en": "Gulf-style milk tea with cardamom",
+          "price": 10, "currency": "SAR",
+          "allergens": ["milk"], "allergens_confirmed": false,
+          "kcal": 120, "caffeine_mg": 45, "nutrition_estimated": true, "available": true
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "slug": "dessert",
+      "name_ar": "الحلى",
+      "name_en": "Desserts",
+      "sub_ar": "حلى يليق بقهوتك",
+      "sub_en": "Desserts worthy of your coffee",
+      "image": "assets/cat/dessert.jpg",
+      "items": [
+        {
+          "id": "s1",
+          "name_ar": "كوكيز شوكولاتة",
+          "name_en": "Chocolate Cookie",
+          "desc_ar": "كوكيز طري بقطع الشوكولاتة الداكنة",
+          "desc_en": "Soft cookie with dark chocolate chunks",
+          "price": 15, "currency": "SAR",
+          "allergens": ["gluten", "eggs", "milk", "soy"], "allergens_confirmed": false,
+          "kcal": 210, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "s2",
+          "name_ar": "سان سبستيان",
+          "name_en": "San Sebastián",
+          "desc_ar": "تشيز كيك الباسك المحروق — قلب كريمي",
+          "desc_en": "Basque burnt cheesecake — creamy heart",
+          "price": 24, "currency": "SAR",
+          "allergens": ["gluten", "eggs", "milk"], "allergens_confirmed": false,
+          "kcal": 410, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "s3",
+          "name_ar": "تشيز كيك",
+          "name_en": "Cheesecake",
+          "desc_ar": "كلاسيكي على قاعدة بسكويت",
+          "desc_en": "Classic on a biscuit base",
+          "price": 22, "currency": "SAR",
+          "allergens": ["gluten", "eggs", "milk"], "allergens_confirmed": false,
+          "kcal": 380, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "s4",
+          "name_ar": "كيكة العسل",
+          "name_en": "Honey Cake",
+          "desc_ar": "طبقات هشة بكريمة العسل",
+          "desc_en": "Delicate layers with honey cream",
+          "price": 22, "currency": "SAR",
+          "allergens": ["gluten", "eggs", "milk"], "allergens_confirmed": false,
+          "kcal": 350, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "s5",
+          "name_ar": "كرواسون",
+          "name_en": "Croissant",
+          "desc_ar": "كرواسون زبدة فرنسي",
+          "desc_en": "French butter croissant",
+          "price": 12, "currency": "SAR",
+          "allergens": ["gluten", "eggs", "milk"], "allergens_confirmed": false,
+          "kcal": 230, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        },
+        {
+          "id": "s6",
+          "name_ar": "كرواسون لوز",
+          "name_en": "Almond Croissant",
+          "desc_ar": "محشو كريمة اللوز ومغطى باللوز المحمّص",
+          "desc_en": "Almond cream filling, toasted almonds",
+          "price": 16, "currency": "SAR",
+          "allergens": ["gluten", "eggs", "milk", "treenuts"], "allergens_confirmed": false,
+          "kcal": 320, "caffeine_mg": 0, "nutrition_estimated": true, "available": true
+        }
+      ]
+    }
+  ]
+}
